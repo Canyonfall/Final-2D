@@ -181,4 +181,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Kickable
   _rigidbody: {fileID: 3060918922396557090}
-  _explosionVfxPrefab: {fileID: 0}
+  _explosionVfxPrefab: {fileID: 3980153077105098608, guid: e6896a4ec7c604fdfbcc98e49c6ac9f9, type: 3}

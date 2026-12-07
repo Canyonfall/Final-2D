@@ -4,4 +4,15 @@ using UnityEngine;
 // Use this to remove your explosion VFX when they're done playing.
 public class TimedDestroy : MonoBehaviour
 {
+    [SerializeField] private float _lifetime = 1.05f;
+
+    private void Update()
+    {
+        _lifetime -= Time.deltaTime;
+
+        if (_lifetime <= 0)
+        {
+            Destroy(gameObject);
+        }
+    }
 }
